@@ -11,7 +11,7 @@
           "title": "System Maintenance",
           "message": "Your LMS may become briefly unavailable on Sunday for 1-5 minutes for routine maintenance.",
           
-          "degradation": {
+          "maintenance": {
               "start": "2026-11-22T22:00:00Z",
               "end": "2026-11-22T22:05:00Z"
           },
