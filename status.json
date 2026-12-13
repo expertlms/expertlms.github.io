@@ -9,14 +9,14 @@
      {
           "id": "521addd3-b2c7-451c-9d7f-0c30fd4b5728",
           "title": "System Maintenance",
-          "message": "Your LMS may become briefly unavailable on Sunday for 1-5 minutes for routine maintenance.",
+          "message": "Your LMS will return shortly.",
           
           "maintenance": {
               "start": "2026-12-13T22:00:00Z",
-              "end": "2026-12-13T22:05:00Z"
+              "end": "2026-12-13T22:10:00Z"
           },
       
-          "updatedAt": "2026-12-11T08:00:00Z"
+          "updatedAt": "2026-12-13T22:05:00Z"
       }
   ]
 }
