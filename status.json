@@ -6,17 +6,5 @@
   "description": "The system is currently unavailable for maintenance. Please check back soon.",
 
   "notices": [
-     {
-          "id": "521addd3-b2c7-451c-9d7f-0c30fd4b5728",
-          "title": "System Maintenance",
-          "message": "We're applying finishing touches. Access to your LMS will be back soon!",
-          
-          "maintenance": {
-              "start": "2026-12-13T22:00:00Z",
-              "end": "2026-12-13T22:30:00Z"
-          },
-      
-          "updatedAt": "2026-12-13T22:17:00Z"
-      }
   ]
 }
