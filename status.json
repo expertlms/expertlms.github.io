@@ -9,14 +9,14 @@
      {
           "id": "521addd3-b2c7-451c-9d7f-0c30fd4b5728",
           "title": "System Maintenance",
-          "message": "Your LMS will return shortly.",
+          "message": "We're applying finishing touches. Access to your LMS will be back soon!",
           
           "maintenance": {
               "start": "2026-12-13T22:00:00Z",
-              "end": "2026-12-13T22:10:00Z"
+              "end": "2026-12-13T22:15:00Z"
           },
       
-          "updatedAt": "2026-12-13T22:05:00Z"
+          "updatedAt": "2026-12-13T22:08:00Z"
       }
   ]
 }
